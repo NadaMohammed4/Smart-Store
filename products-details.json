@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 17 Pro",
+    "price": "1299",
+    "image": "./images/1.jpg",
+    "caption": "Powerful Pro phone with advanced camera and high performance.",
+    "color": "Space Black",
+    "description": "The iPhone 17 Pro is designed for users who demand top-level performance and premium quality. It delivers extremely fast speed with the latest generation processor, smooth multitasking, and an advanced camera system that captures professional photos and videos in any lighting.",
+    "features": [
+      "Next-gen A17 Pro chip",
+      "48MP professional camera",
+      "Ultra Retina XDR display",
+      "Face ID security",
+      "All-day battery performance"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "iPhone 17",
+    "price": "1299",
+    "image": "./images/2.jpg",
+    "caption": "Powerful Pro phone with advanced camera and high performance.",
+    "color": "Blue Titanium",
+    "description": "The iPhone 17 offers a perfect balance between performance and design. It provides fast processing power, smooth user experience, and a high-quality camera system.",
+    "features": [
+      "Fast A17 chip",
+      "Dual camera system",
+      "Super Retina display",
+      "Secure Face ID",
+      "Long-lasting battery"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "iPhone 17 Pro",
+    "price": "1299",
+    "image": "./images/3.jpg",
+    "caption": "Powerful Pro phone with advanced camera and high performance.",
+    "color": "Silver",
+    "description": "Premium smartphone offering top performance and smooth experience for gaming, photography, and multitasking.",
+    "features": [
+      "A17 Pro performance",
+      "Advanced camera system",
+      "High refresh display",
+      "Strong battery life",
+      "Premium build"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "iPhone 17",
+    "price": "300",
+    "image": "./images/4.jpg",
+    "caption": "Latest iPhone with fast performance, great camera, and smooth display.",
+    "color": "Midnight",
+    "description": "Budget-friendly iPhone with good performance for daily use, social media, and light gaming.",
+    "features": [
+      "Efficient processor",
+      "Clear display",
+      "Good battery life",
+      "Dual camera",
+      "Lightweight design"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "iPhone 17",
+    "price": "1099",
+    "image": "./images/5.jpg",
+    "caption": "Latest iPhone with fast performance, great camera, and smooth display.",
+    "color": "White",
+    "description": "Modern smartphone with strong performance, smooth experience, and elegant design.",
+    "features": [
+      "Fast processing",
+      "High-quality display",
+      "Advanced camera",
+      "Strong battery",
+      "Sleek design"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "iPhone 17",
+    "price": "1099",
+    "image": "./images/6.jpg",
+    "caption": "Latest iPhone with fast performance, great camera, and smooth display.",
+    "color": "Green",
+    "description": "Balanced smartphone offering speed, performance, and stylish look for daily use.",
+    "features": [
+      "Efficient performance",
+      "Sharp display",
+      "Good camera",
+      "Long battery life",
+      "Modern design"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "iPhone 16 Pro Max",
+    "price": "1199",
+    "image": "./images/7.jpg",
+    "caption": "Big screen, strong battery, and professional camera system.",
+    "color": "Natural Titanium",
+    "description": "Large immersive display with powerful performance and professional camera system.",
+    "features": [
+      "A16 Pro chip",
+      "Pro camera system",
+      "Large display",
+      "Long battery life",
+      "Titanium design"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "iPhone 16 Pro Max",
+    "price": "1199",
+    "image": "./images/8.jpg",
+    "caption": "Big screen, strong battery, and professional camera system.",
+    "color": "Gold",
+    "description": "Luxury smartphone with excellent performance and advanced photography features.",
+    "features": [
+      "Powerful processor",
+      "Pro zoom camera",
+      "Bright display",
+      "Strong battery",
+      "Luxury finish"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "iPhone 16 Pro Max",
+    "price": "1199",
+    "image": "./images/9.jpg",
+    "caption": "Big screen, strong battery, and professional camera system.",
+    "color": "Black Titanium",
+    "description": "Premium device with advanced camera features and smooth performance.",
+    "features": [
+      "Fast performance",
+      "Advanced camera",
+      "High refresh display",
+      "Durable body",
+      "Long battery life"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "iPhone 14",
+    "price": "799",
+    "image": "./images/10.jpg",
+    "caption": "Affordable iPhone with good performance and solid camera.",
+    "color": "Blue",
+    "description": "Reliable smartphone with strong performance for everyday use and social media.",
+    "features": [
+      "A15 chip",
+      "Dual camera",
+      "Good battery life",
+      "Clear display",
+      "Stable performance"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "iPhone 14",
+    "price": "799",
+    "image": "./images/11.jpg",
+    "caption": "Affordable iPhone with good performance and solid camera.",
+    "color": "Purple",
+    "description": "Affordable Apple device with smooth performance and decent camera quality.",
+    "features": [
+      "A15 chip",
+      "Dual camera",
+      "Good battery",
+      "Retina display",
+      "Light design"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "iPhone 14",
+    "price": "799",
+    "image": "./images/12.jpg",
+    "caption": "Affordable iPhone with good performance and solid camera.",
+    "color": "Midnight",
+    "description": "Budget iPhone with stable performance and smooth user experience.",
+    "features": [
+      "Fast A15 chip",
+      "Clear display",
+      "Stable performance",
+      "Dual camera",
+      "Efficient battery"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Smart Watch",
+    "price": "250",
+    "image": "./images/13.jpg",
+    "caption": "Tracks health, shows notifications, and supports calls.",
+    "color": "Black",
+    "description": "Smart watch for fitness tracking, notifications, and daily health monitoring.",
+    "features": [
+      "Heart rate tracking",
+      "Sleep monitoring",
+      "Call notifications",
+      "Fitness tracking",
+      "Water resistant"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Smart Watch",
+    "price": "250",
+    "image": "./images/14.jpg",
+    "caption": "Tracks health, shows notifications, and supports calls.",
+    "color": "Silver",
+    "description": "Modern smartwatch designed to track health and keep you connected.",
+    "features": [
+      "Activity tracking",
+      "Heart rate sensor",
+      "Sleep analysis",
+      "Message alerts",
+      "Long battery"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Smart Watch",
+    "price": "250",
+    "image": "./images/15.jpg",
+    "caption": "Tracks health, shows notifications, and supports calls.",
+    "color": "Black",
+    "description": "Smart wearable device that helps you manage fitness and notifications.",
+    "features": [
+      "Fitness tracking",
+      "Heart sensor",
+      "Sleep tracking",
+      "Call alerts",
+      "Battery efficient"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "AirPods",
+    "price": "100",
+    "image": "./images/17.jpg",
+    "caption": "Wireless earbuds with clear sound and easy connection.",
+    "color": "White",
+    "description": "Wireless earbuds with high-quality sound and smooth connectivity.",
+    "features": [
+      "Clear audio",
+      "Fast connection",
+      "Noise reduction",
+      "Portable design",
+      "Long battery"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "AirPods",
+    "price": "100",
+    "image": "./images/18.jpg",
+    "caption": "Wireless earbuds with clear sound and easy connection.",
+    "color": "White",
+    "description": "Compact earbuds with strong sound quality and easy use.",
+    "features": [
+      "High sound quality",
+      "Bluetooth connection",
+      "Noise isolation",
+      "Lightweight",
+      "Good battery"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Over-Ear Headphones",
+    "price": "80",
+    "image": "./images/19.jpg",
+    "caption": "Powerful sound with noise cancellation and comfort.",
+    "color": "Black",
+    "description": "Over-ear headphones with deep bass and noise isolation.",
+    "features": [
+      "Deep bass",
+      "Noise cancellation",
+      "Comfort fit",
+      "Wired/Wireless",
+      "Durable build"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Over-Ear Headphones",
+    "price": "80",
+    "image": "./images/20.jpg",
+    "caption": "Powerful sound with noise cancellation and comfort.",
+    "color": "Gray",
+    "description": "High-quality headphones for immersive music experience.",
+    "features": [
+      "Clear sound",
+      "Strong bass",
+      "Noise isolation",
+      "Soft cushions",
+      "Long durability"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Over-Ear Headphones",
+    "price": "80",
+    "image": "./images/21.jpg",
+    "caption": "Powerful sound with noise cancellation and comfort.",
+    "color": "Black",
+    "description": "Comfortable headphones designed for gaming and music lovers.",
+    "features": [
+      "Immersive sound",
+      "Deep bass",
+      "Noise reduction",
+      "Comfort design",
+      "Durable build"
+    ]
+  }
+]
